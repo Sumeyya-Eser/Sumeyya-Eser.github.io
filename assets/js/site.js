@@ -5,12 +5,16 @@
 	function show(name) {
 		if (views.indexOf(name) < 0) name = 'about';
 		views.forEach(function (v) {
-			document.getElementById(v).classList.toggle('active', v === name);
+			document.getElementById('view-' + v).classList.toggle('active', v === name);
 		});
 		document.querySelectorAll('#nav a').forEach(function (a) {
-			a.classList.toggle('active', a.dataset.view === name);
+			var on = a.dataset.view === name;
+			a.classList.toggle('active', on);
+			if (on && a.scrollIntoView && window.innerWidth <= 860) {
+				a.scrollIntoView({ block: 'nearest', inline: 'center' });
+			}
 		});
-		window.scrollTo(0, 0);
+		window.scrollTo({ top: 0, behavior: 'instant' });
 	}
 
 	function route() {

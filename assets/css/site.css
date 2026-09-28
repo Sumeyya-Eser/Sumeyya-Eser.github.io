@@ -786,7 +786,12 @@ a.card:hover { transform: translateY(-4px); border-color: rgba(255, 255, 255, 0.
 	.hero-cards { grid-template-columns: 1fr; }
 	.feature { min-height: 170px; }
 	#nav::-webkit-scrollbar { display: none; }
-	#nav a { padding: 8px 12px; font-size: 13.5px; white-space: nowrap; }
+	#nav a { padding: 7px 10px; font-size: 13px; white-space: nowrap; flex-shrink: 0; }
+	#nav {
+		-webkit-mask-image: linear-gradient(90deg, #000 88%, transparent);
+		mask-image: linear-gradient(90deg, #000 88%, transparent);
+		padding-right: 24px;
+	}
 	.view { padding-top: 40px; }
 	.grid.two, .grid.three { grid-template-columns: 1fr; }
 	.project { flex-direction: column; }
