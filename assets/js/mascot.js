@@ -29,7 +29,7 @@
 			"She's worked at Inspiring Teachers, Beebird (React Native / IoT) and Actimi (React Native / Java), plus research internships at TU Graz and Emoty. <a href=\"/#route\" data-nav>See the route →</a>"
 		],
 		education: [
-			"A Master's in Computer Science from Yildiz Technical University, a Bachelor's in Medical Engineering from Biruni University (with an Erasmus semester in Slovakia), and she's currently studying Management Information Systems at İstanbul University. Yes, she likes learning. <a href=\"/#route\" data-nav>Details →</a>"
+			"A Master's in Computer Science from Yildiz Technical University, a Bachelor's in Medical Engineering from Biruni University with an Erasmus semester in Žilina, Slovakia. Yes, she likes learning. <a href=\"/#route\" data-nav>Details →</a>"
 		],
 		stack: [
 			"Daily drivers: React Native, Expo and TypeScript. Cloud: AWS (Lambda, RDS Proxy, Cognito, S3/CloudFront). Testing & delivery: Maestro E2E, Codemagic, GitHub Actions, Hot Updater for OTA updates. Data: WatermelonDB, PostgreSQL. Monitoring: Sentry and PostHog. Plus Objective-C/Java for native modules and Node.js, NestJS, Spring and Docker on the backend."

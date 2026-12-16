@@ -302,7 +302,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .route strong { font-family: var(--display); text-transform: uppercase; line-height: 1.2; }
 .route small { color: var(--soft); font-size: 12px; }
 
-.edu { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 48px; }
+.edu { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 48px; }
 .edu > div { padding: 18px 20px; }
 .edu .k { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; }
 .edu strong { display: block; margin-top: 8px; font-family: var(--display); font-size: 15px; text-transform: uppercase; line-height: 1.25; }
