@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}</title>
+	<meta name="description" content="{{ page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}" />
+	<meta name="theme-color" content="#0b0c0e" />
+	<meta property="og:title" content="{{ page.title | default: site.title }}" />
+	<meta property="og:description" content="{{ page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}" />
+	<meta property="og:image" content="{{ page.cover | default: '/images/sumeyya.jpg' | absolute_url }}" />
+	<script>document.documentElement.className += ' js';</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="{{ '/assets/css/fontawesome-all.min.css' | relative_url }}" />
+	<link rel="stylesheet" href="{{ '/assets/css/dossier.css' | relative_url }}" />
+	<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/favicon/apple-touch-icon.png' | relative_url }}" />
+	<link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon/favicon-32x32.png' | relative_url }}" />
+	<link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon/favicon-16x16.png' | relative_url }}" />
+	{% feed_meta %}
+</head>
+
+<body data-page="{{ page.nav | default: 'home' }}">
+
+	{% if page.intro %}
+	<div class="intro" id="intro" lang="en" hidden aria-hidden="true">
+		<span class="muted">Establishing secure link</span>
+		<div class="intro-bar"><i></i></div>
+		<span class="accent pulse">Clearance level: visitor</span>
+		<small>click to skip</small>
+	</div>
+	{% endif %}
+
+	<div class="xhair" id="xhair" aria-hidden="true"><i class="xv"></i><i class="xh"></i><span></span></div>
+
+	<header class="hdr" lang="en">
+		<a class="logo" href="{{ '/' | relative_url }}" aria-label="Home">SEA<b>/</b>OS</a>
+		<nav class="nav" aria-label="Primary">
+			<a href="{{ '/#file' | relative_url }}"><span>01</span>File</a>
+			<a href="{{ '/#missions' | relative_url }}"><span>02</span>Missions</a>
+			<a href="{{ '/#route' | relative_url }}"><span>03</span>Route</a>
+			<a href="{{ '/blog/' | relative_url }}" {% if page.nav == 'blog' %}class="on" aria-current="page"{% endif %}><span>04</span>Journal</a>
+			<a href="{{ '/photos/' | relative_url }}" {% if page.nav == 'photos' %}class="on" aria-current="page"{% endif %}><span>05</span>Photos</a>
+			<a href="#contact"><span>06</span>Contact</a>
+		</nav>
+		<div class="hdr-right">
+			<button class="quick" id="quick-open" type="button" aria-label="Open quick navigate"><span id="quick-kbd">⌘K</span></button>
+			<span class="clock"><span class="accent pulse">●</span> <span id="clock">--:--:--</span> TRT</span>
+		</div>
+	</header>
+
+	{{ content }}
+
+	<footer class="foot" id="contact" lang="en">
+		<p>Transmission open</p>
+		<a class="big" href="mailto:{{ site.email }}">Open a channel <b>↗</b></a>
+		<a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
+		<div class="ticker" aria-label="Social links">
+			<div>
+				<a href="https://github.com/Sumeyya-Eser" target="_blank" rel="noopener">GitHub</a><b>✦</b>
+				<a href="https://www.linkedin.com/in/s%C3%BCmeyya-eser-" target="_blank" rel="noopener">LinkedIn</a><b>✦</b>
+				<a href="https://medium.com/@smeyyaeser" target="_blank" rel="noopener">Medium</a><b>✦</b>
+				<a href="https://www.instagram.com/smyya.eser" target="_blank" rel="noopener">Instagram</a><b>✦</b>
+				<a href="mailto:{{ site.email }}">{{ site.email }}</a><b>✦</b>
+			</div>
+		</div>
+		<div class="fine"><span>© {{ 'now' | date: '%Y' }} Sümeyya Eser Arslan</span><span>Tekirdağ, TR · 40.98°N 27.51°E</span></div>
+	</footer>
+
+	<div id="palette" class="palette" lang="en" hidden>
+		<div class="palette-box" role="dialog" aria-modal="true" aria-label="Quick navigate">
+			<div class="palette-input">
+				<span>Go</span>
+				<input id="palette-search" type="text" placeholder="Jump to a page, entry or link..." autocomplete="off" />
+				<kbd>Esc</kbd>
+			</div>
+			<ul id="palette-list"></ul>
+		</div>
+	</div>
+
+	<div id="bot" lang="en">
+		<div class="bot-hint" id="bot-hint" hidden>Hi! I'm Bit. Ask me about Sümeyya</div>
+		<section class="bot-panel" id="bot-panel" aria-label="Chat with Bit" hidden>
+			<header class="bot-head">
+				<span class="blob mini" aria-hidden="true"><span class="eyes"><i></i><i></i></span></span>
+				<div>
+					<strong>Bit</strong>
+					<small><span class="status"></span>Field agent, very small</small>
+				</div>
+				<button type="button" class="bot-close" id="bot-close" aria-label="Close chat"><i class="fas fa-times"></i></button>
+			</header>
+			<div class="bot-log" id="bot-log" aria-live="polite"></div>
+			<div class="bot-chips" id="bot-chips"></div>
+			<form class="bot-form" id="bot-form" autocomplete="off">
+				<input id="bot-input" type="text" maxlength="300" placeholder="Ask me something..." aria-label="Message" />
+				<button type="submit" aria-label="Send"><i class="fas fa-arrow-up"></i></button>
+			</form>
+		</section>
+		<button type="button" class="blob" id="bot-toggle" aria-label="Chat with Bit" aria-expanded="false">
+			<span class="eyes"><i></i><i></i></span>
+		</button>
+	</div>
+
+	<script>
+		window.SEA_ENTRIES = [{% for post in site.posts limit: 20 %}{ "label": {{ post.title | jsonify }}, "href": {{ post.url | relative_url | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}];
+		window.SEA_HOME = {{ '/' | relative_url | jsonify }};
+	</script>
+	<script src="{{ '/assets/js/dossier.js' | relative_url }}"></script>
+	<script src="{{ '/assets/js/mascot.js' | relative_url }}"></script>
+	{% if page.scripts %}{% for s in page.scripts %}<script src="{{ s | relative_url }}"></script>{% endfor %}{% endif %}
+</body>
+
+</html>

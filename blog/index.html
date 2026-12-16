@@ -1,0 +1,55 @@
+---
+layout: default
+title: Günlük
+nav: blog
+lang: tr
+description: Kod, hayat, yolculuklar ve aradaki her şey. Sümeyya Eser Arslan'ın günlüğü.
+---
+<main class="wrap">
+	<section class="page-head">
+		<div class="meta"><span>[04] Journal</span><span>Saha notları</span>{% if site.posts.size > 0 %}<span class="accent pulse">● Son kayıt: {{ site.posts.first.date | date: '%d.%m.%Y' }}</span>{% endif %}</div>
+		<h1>Günlük</h1>
+		<p>Kod, hayat, yolculuklar ve aradaki her şey. Bazı kayıtlar <span class="red" tabindex="0">sadece meraklılar için</span>.</p>
+	</section>
+
+	{% assign total = site.posts.size %}
+	{% assign tags = site.tags | sort %}
+
+	<div class="tools">
+		<label class="search"><span>Ara</span><input id="post-search" type="search" placeholder="kayıtlarda ara..." autocomplete="off" /></label>
+		{% if tags.size > 0 %}
+		<div class="chips" role="group" aria-label="Etiketler">
+			<button type="button" class="chip on" data-tag="all" aria-pressed="true">Hepsi</button>
+			{% for t in tags %}<button type="button" class="chip" data-tag="{{ t[0] | slugify }}" aria-pressed="false">{{ t[0] }}</button>{% endfor %}
+		</div>
+		{% endif %}
+	</div>
+
+	<section class="blog-grid">
+		<div class="posts panel" id="post-list">
+			{% if total > 0 %}
+			{% for post in site.posts %}
+			{% assign n = total | minus: forloop.index0 %}
+			{% assign words = post.content | number_of_words %}
+			{% assign mins = words | divided_by: 200 | at_least: 1 %}
+			<a class="post-row" href="{{ post.url | relative_url }}" style="animation-delay: {{ forloop.index0 | times: 0.12 }}s" data-tags="{% for t in post.tags %}{{ t | slugify }} {% endfor %}" data-search="{{ post.title | append: ' ' | append: post.excerpt | strip_html | downcase | escape }}">
+				<span class="no">ENTRY {{ n | prepend: '00' | slice: -3, 3 }}<br />{{ post.date | date: '%d.%m.%y' }}</span>
+				<span class="t"><strong>{{ post.title }}</strong><span>{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 120 }}</span></span>
+				<span class="tg">{% if post.tags.size > 0 %}{{ post.tags | join: ' · ' }} · {% endif %}{{ mins }} dk</span>
+				<span class="go">Aç →</span>
+			</a>
+			{% endfor %}
+			<p class="empty" id="post-none" hidden>Bu aramayla eşleşen kayıt yok</p>
+			{% else %}
+			<p class="empty" style="margin: 24px">İlk kayıt yolda</p>
+			{% endif %}
+		</div>
+
+		<aside class="side">
+			{% if site.now and site.now != "" %}
+			<div class="panel corners"><span class="k">Şu an</span><p>{{ site.now }}</p></div>
+			{% endif %}
+			<div class="panel"><span class="k">Frekansa bağlan</span><p>Yeni kayıtlardan haberdar ol.</p><a class="btn" href="{{ '/feed.xml' | relative_url }}">RSS feed</a></div>
+		</aside>
+	</section>
+</main>

@@ -17,19 +17,19 @@
 			"Hello again! What would you like to know?"
 		],
 		who: [
-			"Sümeyya Eser Arslan is a <strong>mobile developer</strong> with 5+ years of experience in React Native. She builds iOS & Android apps end to end, from the first prototype to the App Store and Play Store. She's currently at <a href=\"https://inspiringteachers.org/\" target=\"_blank\" rel=\"noopener\">Inspiring Teachers</a>."
+			"Sümeyya Eser Arslan is a <strong>mobile developer</strong> with 5+ years of experience in React Native. She builds iOS & Android apps end to end, from the first prototype to the App Store and Play Store. She's currently at <a href=\"https://inspiringteachers.org/\" target=\"_blank\" rel=\"noopener\">Inspiring Teachers</a>, a nonprofit helping teachers in low-resource classrooms across Africa, where she builds offline-first apps that keep working even without a connection."
 		],
 		build: [
 			"Lately a lot of the stuff <em>around</em> the app: she built the E2E test infrastructure, the OTA update pipeline and AWS backends at Inspiring Teachers, and led performance optimization on the main app. She also loves apps that talk to real devices, like health gadgets, BLE sensors and smart home appliances."
 		],
 		projects: [
-			"Some favorites: <strong>Rafaltın</strong> (a digital gold marketplace), <strong>Çerkezköy Health</strong> (duty pharmacies & medication reminders) and the <strong>Beebird</strong> smart home apps. <a href=\"#projects\" data-nav>See all projects →</a>"
+			"Some favorites: <strong>Rafaltın</strong> (a digital gold marketplace), <strong>Çerkezköy Health</strong> (duty pharmacies & medication reminders) and the <strong>Beebird</strong> smart home apps. <a href=\"/#missions\" data-nav>See all mission files →</a>"
 		],
 		experience: [
-			"She's worked at Inspiring Teachers, Beebird (React Native / IoT) and Actimi (React Native / Java), plus research internships at TU Graz and Emoty. <a href=\"#experience\" data-nav>Full timeline →</a>"
+			"She's worked at Inspiring Teachers, Beebird (React Native / IoT) and Actimi (React Native / Java), plus research internships at TU Graz and Emoty. <a href=\"/#route\" data-nav>See the route →</a>"
 		],
 		education: [
-			"A Master's in Computer Science from Yildiz Technical University, a Bachelor's in Medical Engineering from Biruni University (with an Erasmus semester in Slovakia), and she's currently studying Management Information Systems at İstanbul University. Yes, she likes learning. <a href=\"#education\" data-nav>Details →</a>"
+			"A Master's in Computer Science from Yildiz Technical University, a Bachelor's in Medical Engineering from Biruni University (with an Erasmus semester in Slovakia), and she's currently studying Management Information Systems at İstanbul University. Yes, she likes learning. <a href=\"/#route\" data-nav>Details →</a>"
 		],
 		stack: [
 			"Daily drivers: React Native, Expo and TypeScript. Cloud: AWS (Lambda, RDS Proxy, Cognito, S3/CloudFront). Testing & delivery: Maestro E2E, Codemagic, GitHub Actions, Hot Updater for OTA updates. Data: WatermelonDB, PostgreSQL. Monitoring: Sentry and PostHog. Plus Objective-C/Java for native modules and Node.js, NestJS, Spring and Docker on the backend."
@@ -47,7 +47,10 @@
 		secret: [
 			"Secret: before writing apps she studied medical engineering and did neuroscience internships. That's why she's a little obsessed with health devices. 🤫",
 			"Another secret: I blink every five seconds. I'm not tired, it's just a feature.",
-			"Okay, last one: if you press ⌘K (or Ctrl+K) on this site, something useful happens."
+			"Okay, last one: if you press ⌘K (or Ctrl+K) on this site, something useful happens. And those black bars in her file? Hover them."
+		],
+		journal: [
+			"She keeps a journal about code, life and travels. <a href=\"/blog/\" data-nav>Open the journal →</a> There's also a photo archive: <a href=\"/photos/\" data-nav>field captures →</a>"
 		],
 		thanks: [
 			"Anytime! 💙",
@@ -60,6 +63,7 @@
 	};
 
 	var keywords = [
+		['journal', /blog|journal|post|write|writing|photo|picture|günlük|yazı|fotoğraf|blog/i],
 		['hire', /hire|freelance|job|work with|project idea|collab|offer|iş|teklif|çalış|proje(m| fikri)/i],
 		['contact', /contact|email|e-mail|mail|reach|linkedin|iletişim|ulaş/i],
 		['projects', /project|app|portfolio|built|rafalt|beebird|korkmaz|çerkez|proje|uygulama/i],
@@ -81,6 +85,7 @@
 		['stack', 'Tech stack'],
 		['hire', 'I have a project'],
 		['contact', 'How can I reach her?'],
+		['journal', 'Journal & photos'],
 		['secret', 'Tell me a secret 🤫'],
 		['ai', 'Are you an AI?']
 	];

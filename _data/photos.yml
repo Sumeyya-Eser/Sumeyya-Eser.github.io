@@ -1,0 +1,15 @@
+# Fotoğraflar sayfası (/photos/) bu listeden oluşur. En üstteki en önce görünür.
+# Yeni fotoğraf eklemek için:
+#   1. Fotoğrafı images/photos/ klasörüne koy (2000px'ten küçük, .jpg tercihen).
+#   2. Aşağıya bir kayıt ekle ve baştaki "[]" satırını sil.
+#
+# - src: /images/photos/zilina-kis.jpg   # zorunlu
+#   title: Žilina'da ilk kar              # isteğe bağlı, buradan sonrası hepsi
+#   place: Žilina, Slovakya
+#   date: 12.2018
+#   coords: 49.22°N 18.74°E
+#   album: Seyahat                        # albüm filtresi için (tek albüm)
+#   note: Kısa bir not.
+#   post: /blog/zilina-da-alti-ay/        # ilgili günlük kaydı
+
+[]

@@ -1,392 +1,147 @@
-<!DOCTYPE html>
-<html lang="en">
+---
+layout: default
+intro: true
+nav: home
+---
+<main class="wrap">
 
-<head>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<title>Sümeyya Eser Arslan | React Native & Mobile Developer</title>
-	<meta name="description" content="Sümeyya Eser Arslan is a React Native and mobile developer with 5+ years of experience building iOS and Android apps, BLE/IoT integrations and end-to-end app releases." />
-	<meta name="theme-color" content="#0a0a0b" />
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-	<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
-	<link rel="stylesheet" href="assets/css/site.css" />
-	<link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png" />
-	<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png" />
-	<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon/favicon-16x16.png" />
-</head>
-
-<body>
-
-	<!-- Sidebar -->
-	<aside id="sidebar">
-		<div class="profile">
-			<img src="images/sumeyya.jpg" alt="Sümeyya Eser Arslan" width="96" height="96" />
-			<h1>Sümeyya Eser Arslan</h1>
-			<p class="role">Fullstack Software Engineer</p>
+	<!-- 01 · FILE -->
+	<section class="hero" id="file">
+		<div class="hero-copy">
+			<div class="meta"><span>Dossier № 0001</span><span>40.98°N 27.51°E</span><span>Tekirdağ, TR</span></div>
+			<div class="stampbox">
+				<span class="stamp" id="stamp">Declassified</span>
+				<h1 class="name" aria-label="Sümeyya Eser Arslan"><span data-scramble aria-hidden="true">Sümeyya</span><span data-scramble aria-hidden="true">Eser Arslan</span></h1>
+			</div>
+			<p class="bio">Subject builds mobile apps that talk to real things: <span class="red" tabindex="0">health devices</span>, <span class="red" tabindex="0">smart kitchens</span> and <span class="red" tabindex="0">gold markets</span>. 5+ years of React Native, from the first prototype to the App Store. Before writing code, she studied <span class="red" tabindex="0">medical engineering and the human brain</span>. Current assignment: <span class="red" tabindex="0">Inspiring Teachers</span>, building offline-first apps that help teachers in <span class="red" tabindex="0">low-resource classrooms across Africa</span> keep children learning, even when the signal drops.</p>
+			<p class="hint">↳ Hover the black bars to declassify</p>
+			<div class="cta">
+				<a class="btn solid" href="#missions">Open mission files</a>
+				<a class="btn line" href="{{ '/blog/' | relative_url }}">Read her journal</a>
+			</div>
 		</div>
 
-		<button class="quick" id="quick-open" type="button" aria-label="Open quick navigate">
-			<span><i class="fas fa-search"></i> Quick navigate</span>
-			<kbd id="quick-kbd">⌘K</kbd>
-		</button>
+		<figure class="portrait">
+			<img src="images/sumeyya.jpg" alt="Sümeyya Eser Arslan" width="460" height="460" />
+			<div class="tint" aria-hidden="true"></div>
+			<div class="scan" aria-hidden="true"></div>
+			<div class="face" aria-hidden="true"><small>Match · SEA-0001</small></div>
+			<span class="c c1" aria-hidden="true"></span><span class="c c2" aria-hidden="true"></span><span class="c c3" aria-hidden="true"></span><span class="c c4" aria-hidden="true"></span>
+			<figcaption><span>Subject: S. E. Arslan</span><span class="accent">Status: active</span></figcaption>
+		</figure>
+	</section>
 
-		<nav id="nav" aria-label="Primary">
-			<a href="#about" data-view="about" class="active">About</a>
-			<a href="#projects" data-view="projects">Projects</a>
-			<a href="#experience" data-view="experience">Experience</a>
-			<a href="#education" data-view="education">Education</a>
-			<a href="#contact" data-view="contact">Contact</a>
-		</nav>
-
-		<ul class="socials">
-			<li><a href="https://github.com/Sumeyya-Eser" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
-			<li><a href="https://www.linkedin.com/in/s%C3%BCmeyya-eser-" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
-			<li><a href="https://medium.com/@smeyyaeser" aria-label="Medium"><i class="fab fa-medium"></i></a></li>
-			<li><a href="https://www.instagram.com/smyya.eser" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
-		</ul>
-	</aside>
-
-	<button id="sidebar-toggle" type="button" aria-label="Toggle sidebar"><i class="fas fa-columns"></i></button>
-
-	<main id="main">
-
-		<!-- ABOUT -->
-		<section class="view active" id="view-about">
-			<div class="hero">
-				<div class="hero-copy">
-					<p class="eyebrow">About</p>
-					<h2 class="headline">I turn ideas into mobile apps <span>people actually use.</span></h2>
-					<p class="lead">Mobile developer with 5+ years of experience in React Native, currently at <a href="https://inspiringteachers.org/">Inspiring Teachers</a>.</p>
-					<p class="sub">I specialize in cross-platform iOS &amp; Android apps, Bluetooth/IoT integrations and end-to-end delivery, from the first prototype to App Store and Play Store release.</p>
-					<div class="cta">
-						<a class="btn primary" href="#projects">View my work <i class="fas fa-arrow-right"></i></a>
-						<a class="btn ghost" href="#contact">Get in touch</a>
-					</div>
-				</div>
-
-				<div class="hero-cards">
-					<a class="card feature wide" href="https://apps.apple.com/tr/app/%C3%A7erkezk%C3%B6y-sa%C4%9Fl%C4%B1k-rehberi/id6756375788?l=tr">
-						<div class="card-text">
-							<div class="card-head">
-								<span class="app-badge"><i class="fas fa-heartbeat"></i></span>
-								<div>
-									<strong>Çerkezköy Health</strong>
-									<small>Health &amp; Local Services</small>
-								</div>
-							</div>
-							<p>Duty pharmacies, medication reminders and family health in one app.</p>
-							<span class="pill">View Project</span>
-						</div>
-						<img class="phone" src="images/cerkez_health.png" alt="Çerkezköy Health app screenshot" loading="lazy" />
-					</a>
-
-					<a class="card feature" href="https://apps.apple.com/tr/app/rafalt%C4%B1n/id6759403988">
-						<div class="card-head">
-							<img class="app-icon" src="images/rafaltin.webp" alt="" width="32" height="32" />
-							<div>
-								<strong>Rafaltın</strong>
-								<small>Gold Marketplace</small>
-							</div>
-						</div>
-						<p>Digital gold listing &amp; auction platform.</p>
-						<span class="round"><i class="fas fa-arrow-right"></i></span>
-					</a>
-
-					<a class="card feature" href="https://github.com/Sumeyya-Eser/KorkmazHome">
-						<div class="card-head">
-							<span class="app-badge"><i class="fas fa-mug-hot"></i></span>
-							<div>
-								<strong>Korkmaz Home</strong>
-								<small>Smart Home &amp; IoT</small>
-							</div>
-						</div>
-						<p>Control smart kitchen appliances.</p>
-						<span class="round"><i class="fas fa-arrow-right"></i></span>
-					</a>
-				</div>
-			</div>
-
-			<div class="marquee" aria-label="Technologies">
-				<div class="marquee-track" id="marquee-track">
-					<span><img src="https://cdn.simpleicons.org/react/9ca3af" alt="" />React Native</span>
-					<span><img src="https://cdn.simpleicons.org/typescript/9ca3af" alt="" />TypeScript</span>
-					<span><img src="https://cdn.simpleicons.org/expo/9ca3af" alt="" />Expo</span>
-					<span><i class="fab fa-aws" aria-hidden="true"></i>AWS</span>
-					<span><i class="fas fa-vial" aria-hidden="true"></i>Maestro E2E</span>
-					<span><i class="fas fa-bolt" aria-hidden="true"></i>OTA · Hot Updater</span>
-					<span><img src="https://cdn.simpleicons.org/codemagic/9ca3af" alt="" />Codemagic</span>
-					<span><img src="https://cdn.simpleicons.org/githubactions/9ca3af" alt="" />GitHub Actions</span>
-					<span><i class="fas fa-database" aria-hidden="true"></i>WatermelonDB</span>
-					<span><img src="https://cdn.simpleicons.org/postgresql/9ca3af" alt="" />PostgreSQL</span>
-					<span><img src="https://cdn.simpleicons.org/sentry/9ca3af" alt="" />Sentry</span>
-					<span><img src="https://cdn.simpleicons.org/posthog/9ca3af" alt="" />PostHog</span>
-					<span><img src="https://cdn.simpleicons.org/javascript/9ca3af" alt="" />JavaScript</span>
-					<span><img src="https://cdn.simpleicons.org/apple/9ca3af" alt="" />iOS</span>
-					<span><img src="https://cdn.simpleicons.org/android/9ca3af" alt="" />Android</span>
-					<span><img src="https://cdn.simpleicons.org/openjdk/9ca3af" alt="" />Java</span>
-					<span><img src="https://cdn.simpleicons.org/nodedotjs/9ca3af" alt="" />Node.js</span>
-					<span><img src="https://cdn.simpleicons.org/nestjs/9ca3af" alt="" />NestJS</span>
-					<span><img src="https://cdn.simpleicons.org/spring/9ca3af" alt="" />Spring</span>
-					<span><img src="https://cdn.simpleicons.org/docker/9ca3af" alt="" />Docker</span>
-					<span><img src="https://cdn.simpleicons.org/git/9ca3af" alt="" />Git</span>
-				</div>
-			</div>
-
-			<div class="block">
-				<p class="eyebrow">What I do</p>
-				<div class="grid three">
-					<div class="card info"><i class="fas fa-mobile-alt"></i><h3>Cross-platform apps</h3><p>React Native &amp; Expo apps for iOS and Android, shipped end to end across multiple tenants and brands.</p></div>
-					<div class="card info"><i class="fab fa-aws"></i><h3>Cloud on AWS</h3><p>Serverless per-tenant backends with Lambda, RDS Proxy in front of Postgres, Cognito auth and S3/CloudFront.</p></div>
-					<div class="card info"><i class="fas fa-vial"></i><h3>Test infrastructure</h3><p>Unit tests with Jest &amp; React Native Testing Library, integration and load tests for the backend, and Maestro E2E on iOS &amp; Android, all running in CI.</p></div>
-					<div class="card info"><i class="fas fa-bolt"></i><h3>OTA updates</h3><p>Set up over-the-air updates with Hot Updater on AWS: automated deploys on release tags, staged rollouts and a force-update flow.</p></div>
-					<div class="card info"><i class="fas fa-tachometer-alt"></i><h3>Performance</h3><p>Profiled key flows and cut re-renders, enabled the New Architecture, optimized lists and removed ~10MB of dead dependencies.</p></div>
-					<div class="card info"><i class="fas fa-rocket"></i><h3>CI/CD &amp; releases</h3><p>Codemagic and GitHub Actions pipelines with automated TestFlight and Play Console releases and Sentry release tracking.</p></div>
-					<div class="card info"><i class="fas fa-sync-alt"></i><h3>Offline-first sync</h3><p>WatermelonDB ↔ Postgres sync with integration, conflict and load tests, so field data survives bad connections.</p></div>
-					<div class="card info"><i class="fab fa-bluetooth-b"></i><h3>Devices &amp; native modules</h3><p>BLE integrations for health and IoT devices, plus native modules in Objective-C and Java when JS is not enough.</p></div>
-					<div class="card info"><i class="fas fa-chart-bar"></i><h3>Data, APIs &amp; real-time</h3><p>Dashboards, HealthKit &amp; Google Fit, PostHog analytics, API integrations and WebSocket services.</p></div>
-				</div>
-			</div>
-		</section>
-
-		<!-- PROJECTS -->
-		<section class="view" id="view-projects">
-			<header class="view-head">
-				<p class="eyebrow">Projects</p>
-				<h2 class="title">Things I've built &amp; shipped.</h2>
-			</header>
-
-			<div class="grid two">
-				<a class="card project" href="https://apps.apple.com/tr/app/rafalt%C4%B1n/id6759403988">
-					<img class="thumb icon" src="images/rafaltin.webp" alt="Rafaltın" loading="lazy" />
-					<div class="body">
-						<h3>Rafaltın <i class="fas fa-external-link-alt"></i></h3>
-						<p>A platform that digitizes gold buying and selling, securely connecting individual sellers with professional jewelers through a transparent digital listing and auction system.</p>
-						<ul class="chips"><li>React Native</li><li>Marketplace</li><li>App Store</li></ul>
-					</div>
-				</a>
-				<a class="card project" href="https://apps.apple.com/tr/app/%C3%A7erkezk%C3%B6y-sa%C4%9Fl%C4%B1k-rehberi/id6756375788?l=tr">
-					<img class="thumb phone-thumb" src="images/cerkez_health.png" alt="Çerkezköy Health" loading="lazy" />
-					<div class="body">
-						<h3>Çerkezköy Health <i class="fas fa-external-link-alt"></i></h3>
-						<p>A local health assistant combining real-time duty pharmacy tracking, medication reminders and family health monitoring in a single modern interface.</p>
-						<ul class="chips"><li>React Native</li><li>Health</li><li>App Store</li></ul>
-					</div>
-				</a>
-				<a class="card project" href="https://apps.apple.com/tr/app/beebird-smart-home-connect/id6744243298?l=tr">
-					<img class="thumb icon" src="images/beebirdhome.png" alt="BeebirdHome" loading="lazy" />
-					<div class="body">
-						<h3>BeebirdHome <i class="fas fa-external-link-alt"></i></h3>
-						<p>A cross-platform app that connects with smart health devices to track, analyze and visualize users' wellness data in real time.</p>
-						<ul class="chips"><li>React Native</li><li>BLE</li><li>Health data</li></ul>
-					</div>
-				</a>
-				<a class="card project" href="https://apps.apple.com/tr/app/beebird-smart-home-connect/id6744243298?l=tr">
-					<img class="thumb wide-thumb" src="images/beebirdsmarthome.png" alt="Beebird Smart Home Connect" loading="lazy" />
-					<div class="body">
-						<h3>Beebird Smart Home Connect <i class="fas fa-external-link-alt"></i></h3>
-						<p>Control and monitor smart home devices seamlessly. The entire front-end of the Beebird mobile apps was designed and implemented by me, start to finish.</p>
-						<ul class="chips"><li>React Native</li><li>IoT</li><li>App Store</li></ul>
-					</div>
-				</a>
-				<a class="card project" href="https://github.com/Sumeyya-Eser/KorkmazHome">
-					<img class="thumb phone-thumb" src="images/korkmazhome.png" alt="Korkmaz Home" loading="lazy" />
-					<div class="body">
-						<h3>Korkmaz Home <i class="fas fa-external-link-alt"></i></h3>
-						<p>Control and monitor smart kitchen appliances such as coffee machines, kettles and toasters from one cross-platform app.</p>
-						<ul class="chips"><li>React Native</li><li>IoT</li><li>GitHub</li></ul>
-					</div>
-				</a>
-				<a class="card project" href="https://github.com/Sumeyya-Eser/BeeBirdApp/tree/feat/wheel-of-fortune">
-					<img class="thumb wide-thumb" src="images/wheel-of-fortune.jpeg" alt="Wheel of Fortune" loading="lazy" />
-					<div class="body">
-						<h3>Wheel of Fortune <i class="fas fa-external-link-alt"></i></h3>
-						<p>A mobile game where users spin the wheel and win prizes.</p>
-						<ul class="chips"><li>React Native</li><li>Game</li><li>GitHub</li></ul>
-					</div>
-				</a>
-				<a class="card project" href="https://github.com/Sumeyya-Eser/BeeBirdApp/tree/feat/ipad-version">
-					<img class="thumb wide-thumb" src="images/fair-mode.jpeg" alt="Fair Mode" loading="lazy" />
-					<div class="body">
-						<h3>Fair Mode <i class="fas fa-external-link-alt"></i></h3>
-						<p>A Beebird Home feature that lets users manage their smart home devices efficiently without signing in.</p>
-						<ul class="chips"><li>React Native</li><li>iPad</li><li>GitHub</li></ul>
-					</div>
-				</a>
-				<a class="card project" href="https://github.com/Sumeyya-Eser">
-					<img class="thumb icon" src="images/github.png" alt="GitHub" loading="lazy" />
-					<div class="body">
-						<h3>All projects on GitHub <i class="fas fa-external-link-alt"></i></h3>
-						<p>I have many more projects. If you want to see them, just click.</p>
-						<ul class="chips"><li>Open source</li><li>GitHub</li></ul>
-					</div>
-				</a>
-			</div>
-		</section>
-
-		<!-- EXPERIENCE -->
-		<section class="view" id="view-experience">
-			<header class="view-head">
-				<p class="eyebrow">Experience</p>
-				<h2 class="title">Where I've worked.</h2>
-			</header>
-
-			<ol class="timeline">
-				<li>
-					<span class="dot"></span>
-					<a class="card row" href="https://inspiringteachers.org/">
-						<img class="logo" src="images/inspiringteachers.png" alt="" />
-						<div><h3>React Native Developer</h3><p>Inspiring Teachers</p></div>
-						<time>02/2026 – Present</time>
-					</a>
-				</li>
-				<li>
-					<span class="dot"></span>
-					<a class="card row" href="https://beebird.io/">
-						<img class="logo" src="https://beebird.io/cdn/shop/files/dark.svg?v=1696693861" alt="" />
-						<div><h3>Software Developer (React Native / IoT)</h3><p>Beebird</p></div>
-						<time>05/2024 – 08/2025</time>
-					</a>
-				</li>
-				<li>
-					<span class="dot"></span>
-					<a class="card row" href="https://actimi.com/">
-						<img class="logo" src="images/actimi.png" alt="" />
-						<div><h3>Software Developer (React Native / Java)</h3><p>Actimi</p></div>
-						<time>09/2021 – 05/2024</time>
-					</a>
-				</li>
-				<li>
-					<span class="dot"></span>
-					<a class="card row" href="https://www.tugraz.at/institute/cgv/home/">
-						<img class="logo" src="images/tugraz.jpg" alt="" />
-						<div><h3>Computer Science Intern</h3><p>TU Graz</p></div>
-						<time>07/2021 – 01/2022</time>
-					</a>
-				</li>
-				<li>
-					<span class="dot"></span>
-					<a class="card row" href="https://emoty.ai/">
-						<img class="logo" src="images/emoty.jpg" alt="" />
-						<div><h3>Neurotechnology / Neuroscience Intern</h3><p>Emoty</p></div>
-						<time>04/2020 – 05/2021</time>
-					</a>
-				</li>
-				<li>
-					<span class="dot"></span>
-					<div class="card row">
-						<img class="logo" src="images/cerrahpasa.png" alt="" />
-						<div><h3>Neuroscience Intern</h3><p>Cerrahpaşa</p></div>
-						<time>2020</time>
-					</div>
-				</li>
-			</ol>
-		</section>
-
-		<!-- EDUCATION -->
-		<section class="view" id="view-education">
-			<header class="view-head">
-				<p class="eyebrow">Education</p>
-				<h2 class="title">Where I've studied.</h2>
-			</header>
-
-			<ol class="timeline">
-				<li>
-					<span class="dot"></span>
-					<div class="card row">
-						<img class="logo" src="images/istanbul_uni.png" alt="" />
-						<div><h3>Management Information Systems (Bachelor)</h3><p>İstanbul University, Turkey</p></div>
-						<time>08/2023 – Present</time>
-					</div>
-				</li>
-				<li>
-					<span class="dot"></span>
-					<div class="card row">
-						<img class="logo" src="images/yildiz.jpg" alt="" />
-						<div><h3>Computer Science (Master's Degree)</h3><p>Yildiz Technical University, Turkey</p></div>
-						<time>09/2021 – 2023</time>
-					</div>
-				</li>
-				<li>
-					<span class="dot"></span>
-					<div class="card row">
-						<img class="logo" src="images/biruni.png" alt="" />
-						<div><h3>Medical Engineering (Bachelor)</h3><p>Biruni University, Turkey</p></div>
-						<time>09/2016 – 06/2021</time>
-					</div>
-				</li>
-				<li>
-					<span class="dot"></span>
-					<div class="card row">
-						<img class="logo" src="images/zilina.png" alt="" />
-						<div><h3>Medical Engineering (Erasmus Exchange)</h3><p>University of Žilina, Slovakia</p></div>
-						<time>08/2018 – 02/2019</time>
-					</div>
-				</li>
-			</ol>
-		</section>
-
-		<!-- CONTACT -->
-		<section class="view" id="view-contact">
-			<header class="view-head">
-				<p class="eyebrow">Contact</p>
-				<h2 class="title">Let's build something <span>together.</span></h2>
-				<p class="lead">If you have work on these topics, don't hesitate to write to me. You can also reach me on social media.</p>
-			</header>
-
-			<div class="grid two">
-				<a class="card contact" href="mailto:smeyyaeser@gmail.com"><i class="fas fa-envelope"></i><div><small>Email</small><strong>smeyyaeser@gmail.com</strong></div></a>
-				<a class="card contact" href="https://www.linkedin.com/in/s%C3%BCmeyya-eser-"><i class="fab fa-linkedin"></i><div><small>LinkedIn</small><strong>Contact me on LinkedIn</strong></div></a>
-				<a class="card contact" href="https://github.com/Sumeyya-Eser"><i class="fab fa-github"></i><div><small>GitHub</small><strong>Sumeyya-Eser</strong></div></a>
-				<a class="card contact" href="https://medium.com/@smeyyaeser"><i class="fab fa-medium"></i><div><small>Medium</small><strong>@smeyyaeser</strong></div></a>
-				<a class="card contact" href="https://www.instagram.com/smyya.eser"><i class="fab fa-instagram"></i><div><small>Instagram</small><strong>@smyya.eser</strong></div></a>
-				<div class="card contact"><i class="fas fa-map-marker-alt"></i><div><small>Location</small><strong>Tekirdağ, Turkey</strong></div></div>
-			</div>
-		</section>
-
-	</main>
-
-	<!-- Quick navigate palette -->
-	<div id="palette" class="palette" hidden>
-		<div class="palette-box" role="dialog" aria-modal="true" aria-label="Quick navigate">
-			<div class="palette-input">
-				<i class="fas fa-search"></i>
-				<input id="palette-search" type="text" placeholder="Jump to a page or link..." autocomplete="off" />
-				<kbd>Esc</kbd>
-			</div>
-			<ul id="palette-list"></ul>
+	<section class="stats panel" aria-label="In numbers">
+		<div><strong><span data-count="5">5</span>+</strong><span>Years in the field</span></div>
+		<div><strong data-count="3">3</strong><span>Apps live on the App Store</span></div>
+		<div><strong data-count="6">6</strong><span>Roles &amp; internships</span></div>
+		<div><strong data-count="4">4</strong><span>Universities, 2 countries</span></div>
+	</section>
+	<div class="ticker" aria-label="Technologies">
+		<div>
+			<span>React Native</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Expo</span><b>✦</b><span>AWS</span><b>✦</b><span>Maestro E2E</span><b>✦</b><span>Hot Updater OTA</span><b>✦</b><span>Codemagic</span><b>✦</b><span>GitHub Actions</span><b>✦</b><span>WatermelonDB</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>Sentry</span><b>✦</b><span>PostHog</span><b>✦</b><span>iOS</span><b>✦</b><span>Android</span><b>✦</b><span>Java</span><b>✦</b><span>Node.js</span><b>✦</b><span>NestJS</span><b>✦</b><span>Spring</span><b>✦</b><span>Docker</span><b>✦</b>
 		</div>
 	</div>
 
-	<!-- Mascot -->
-	<div id="bot">
-		<div class="bot-hint" id="bot-hint" hidden>Hi! I'm Bit. Ask me about Sümeyya <span aria-hidden="true">👋</span></div>
+	<!-- 02 · MISSIONS -->
+	<section class="sec rv" id="missions">
+		<div class="sec-head"><h2>Mission files</h2><span>Hover a file to unlock it</span></div>
+		<div class="missions">
+			<a class="mf big" href="https://apps.apple.com/tr/app/beebird-smart-home-connect/id6744243298?l=tr" target="_blank" rel="noopener">
+				<img src="images/beebirdsmarthome.png" alt="Beebird smart kitchen devices" loading="lazy" />
+				<span class="shade"></span>
+				<span class="txt"><span class="ok">■ Access granted</span><span class="id">M-01 · Live · iOS</span><strong>Beebird Smart Home</strong><p>Control and monitor smart home and health devices. The entire front-end of the Beebird apps was designed and built by her, start to finish.</p></span>
+			</a>
+			<a class="mf tall" href="https://apps.apple.com/tr/app/%C3%A7erkezk%C3%B6y-sa%C4%9Fl%C4%B1k-rehberi/id6756375788?l=tr" target="_blank" rel="noopener">
+				<img src="images/cerkez_health.png" alt="Çerkezköy Health app screen" loading="lazy" />
+				<span class="shade"></span>
+				<span class="txt"><span class="ok">■ Access granted</span><span class="id">M-02 · Live · iOS</span><strong>Çerkezköy Health</strong><p>Duty pharmacies, medication reminders and family health in one app.</p></span>
+			</a>
+			<a class="mf" href="https://github.com/Sumeyya-Eser/KorkmazHome" target="_blank" rel="noopener">
+				<img src="images/korkmazhome.png" alt="Korkmaz Home app screen" loading="lazy" />
+				<span class="shade"></span>
+				<span class="txt"><span class="ok">■ Access granted</span><span class="id">M-03 · GitHub</span><strong>Korkmaz Home</strong></span>
+			</a>
+			<a class="mf icon" href="https://apps.apple.com/tr/app/rafalt%C4%B1n/id6759403988" target="_blank" rel="noopener">
+				<img src="images/rafaltin.webp" alt="Rafaltın app icon" loading="lazy" />
+				<span class="txt"><span class="ok">■ Access granted</span><span class="id">M-04 · Live · iOS</span><strong>Rafaltın</strong></span>
+			</a>
+		</div>
+		<div class="more">
+			<a href="https://apps.apple.com/tr/app/beebird-smart-home-connect/id6744243298?l=tr" target="_blank" rel="noopener"><span class="id">M-05</span><strong>BeebirdHome</strong><p>Connects with smart health devices to track, analyze and visualize wellness data in real time.</p><span class="st">BLE · Open ↗</span></a>
+			<a href="https://github.com/Sumeyya-Eser/BeeBirdApp/tree/feat/ipad-version" target="_blank" rel="noopener"><span class="id">M-06</span><strong>Fair Mode</strong><p>Manage smart home devices on iPad without signing in.</p><span class="st">iPad · Open ↗</span></a>
+			<a href="https://github.com/Sumeyya-Eser" target="_blank" rel="noopener"><span class="id">M-∞</span><strong>The archive</strong><p>Many more experiments live on GitHub.</p><span class="st">GitHub ↗</span></a>
+		</div>
+	</section>
 
-		<section class="bot-panel" id="bot-panel" aria-label="Chat with Bit" hidden>
-			<header class="bot-head">
-				<span class="blob mini" aria-hidden="true"><span class="eyes"><i></i><i></i></span></span>
-				<div>
-					<strong>Bit</strong>
-					<small><span class="status"></span>Sümeyya's tiny assistant</small>
-				</div>
-				<button type="button" class="bot-close" id="bot-close" aria-label="Close chat"><i class="fas fa-times"></i></button>
-			</header>
-			<div class="bot-log" id="bot-log" aria-live="polite"></div>
-			<div class="bot-chips" id="bot-chips"></div>
-			<form class="bot-form" id="bot-form" autocomplete="off">
-				<input id="bot-input" type="text" maxlength="300" placeholder="Ask me something..." aria-label="Message" />
-				<button type="submit" aria-label="Send"><i class="fas fa-arrow-up"></i></button>
-			</form>
-		</section>
+	<!-- CAPABILITIES -->
+	<section class="sec rv" id="capabilities">
+		<div class="sec-head"><h2>Capabilities</h2><span>What she does on a mission</span></div>
+		<div class="caps">
+			<div><i class="fas fa-mobile-alt" aria-hidden="true"></i><h3>Cross-platform apps</h3><p>React Native &amp; Expo apps for iOS and Android, shipped end to end across multiple tenants and brands.</p></div>
+			<div><i class="fab fa-aws" aria-hidden="true"></i><h3>Cloud on AWS</h3><p>Serverless per-tenant backends with Lambda, RDS Proxy in front of Postgres, Cognito auth and S3/CloudFront.</p></div>
+			<div><i class="fas fa-vial" aria-hidden="true"></i><h3>Test infrastructure</h3><p>Jest &amp; React Native Testing Library, backend integration and load tests, and Maestro E2E on iOS &amp; Android, all in CI.</p></div>
+			<div><i class="fas fa-bolt" aria-hidden="true"></i><h3>OTA updates</h3><p>Over-the-air updates with Hot Updater on AWS: automated deploys on release tags, staged rollouts and a force-update flow.</p></div>
+			<div><i class="fas fa-tachometer-alt" aria-hidden="true"></i><h3>Performance</h3><p>Profiled key flows and cut re-renders, enabled the New Architecture, optimized lists and removed ~10MB of dead dependencies.</p></div>
+			<div><i class="fas fa-rocket" aria-hidden="true"></i><h3>CI/CD &amp; releases</h3><p>Codemagic and GitHub Actions pipelines with automated TestFlight and Play Console releases and Sentry release tracking.</p></div>
+			<div><i class="fas fa-sync-alt" aria-hidden="true"></i><h3>Offline-first sync</h3><p>WatermelonDB ↔ Postgres sync with integration, conflict and load tests, so field data survives bad connections.</p></div>
+			<div><i class="fab fa-bluetooth-b" aria-hidden="true"></i><h3>Devices &amp; native modules</h3><p>BLE integrations for health and IoT devices, plus native modules in Objective-C and Java when JS is not enough.</p></div>
+			<div><i class="fas fa-chart-bar" aria-hidden="true"></i><h3>Data, APIs &amp; real-time</h3><p>Dashboards, HealthKit &amp; Google Fit, PostHog analytics, API integrations and WebSocket services.</p></div>
+		</div>
+	</section>
 
-		<button type="button" class="blob" id="bot-toggle" aria-label="Chat with Bit" aria-expanded="false">
-			<span class="eyes"><i></i><i></i></span>
-		</button>
-	</div>
+	<!-- 03 · ROUTE -->
+	<section class="sec rv" id="route">
+		<div class="sec-head"><h2>Route</h2><span>From the brain lab to the App Store</span></div>
+		<div class="route">
+			<div class="route-in">
+				<div class="route-line" aria-hidden="true"><i></i></div>
+				<ol>
+					<li><div><span class="wp"></span><time>2020</time><strong>Cerrahpaşa</strong><small>Neuroscience intern</small></div></li>
+					<li><a href="https://emoty.ai/" target="_blank" rel="noopener"><span class="wp"></span><time>2020 – 21</time><strong>Emoty</strong><small>Neurotechnology intern</small></a></li>
+					<li><a href="https://www.tugraz.at/institute/cgv/home/" target="_blank" rel="noopener"><span class="wp"></span><time>2021 – 22</time><strong>TU Graz</strong><small>Computer science intern</small></a></li>
+					<li><a href="https://actimi.com/" target="_blank" rel="noopener"><span class="wp"></span><time>2021 – 24</time><strong>Actimi</strong><small>React Native / Java</small></a></li>
+					<li><a href="https://beebird.io/" target="_blank" rel="noopener"><span class="wp"></span><time>2024 – 25</time><strong>Beebird</strong><small>React Native / IoT</small></a></li>
+					<li class="now"><a href="https://inspiringteachers.org/" target="_blank" rel="noopener"><span class="wp"></span><time>2026 – now</time><strong>Inspiring Teachers</strong><small>React Native developer</small></a></li>
+				</ol>
+			</div>
+		</div>
+		<div class="edu">
+			<div class="panel"><span class="k">2023 – now</span><strong>Management Information Systems</strong><p>Bachelor · İstanbul University</p></div>
+			<div class="panel"><span class="k">2021 – 2023</span><strong>Computer Science</strong><p>Master's · Yildiz Technical University</p></div>
+			<div class="panel"><span class="k">2016 – 2021</span><strong>Medical Engineering</strong><p>Bachelor · Biruni University</p></div>
+			<div class="panel"><span class="k">2018 – 2019</span><strong>Medical Engineering</strong><p>Erasmus · University of Žilina, Slovakia</p></div>
+		</div>
+	</section>
 
-	<script src="assets/js/site.js"></script>
-	<script src="assets/js/mascot.js"></script>
-</body>
+	<!-- 04 / 05 · JOURNAL + PHOTOS -->
+	<section class="sec pair rv" aria-label="Journal and photos">
+		<div class="panel">
+			<div class="pair-head"><h2>Journal</h2><a href="{{ '/blog/' | relative_url }}">All entries →</a></div>
+			{% assign total = site.posts.size %}
+			{% if total > 0 %}
+			<div class="entries">
+				{% for post in site.posts limit: 3 %}
+				{% assign n = total | minus: forloop.index0 %}
+				<a href="{{ post.url | relative_url }}"><span class="no">ENTRY {{ n | prepend: '00' | slice: -3, 3 }}</span><span>{{ post.title }}</span></a>
+				{% endfor %}
+			</div>
+			{% else %}
+			<p class="empty">First entry incoming</p>
+			{% endif %}
+		</div>
+		<div class="panel">
+			<div class="pair-head"><h2>Field captures</h2><a href="{{ '/photos/' | relative_url }}">Open archive →</a></div>
+			{% if site.data.photos and site.data.photos.size > 0 %}
+			<div class="thumbs">
+				{% for p in site.data.photos limit: 3 %}
+				<a href="{{ '/photos/' | relative_url }}"><img src="{{ p.src | relative_url }}" alt="{{ p.title | default: 'Photo' }}" loading="lazy" /></a>
+				{% endfor %}
+			</div>
+			{% else %}
+			<p class="empty">Captures incoming</p>
+			{% endif %}
+		</div>
+	</section>
 
-</html>
+</main>

@@ -1,0 +1,63 @@
+---
+layout: default
+title: Kareler
+nav: photos
+lang: tr
+description: Gördüğüm, sevdiğim, hatırlamak istediğim anlar. Sümeyya Eser Arslan'ın fotoğraf arşivi.
+---
+{% assign photos = site.data.photos %}
+<main class="wrap">
+	<section class="page-head">
+		<div class="meta"><span>[05] Field captures</span><span>Arşiv</span><span class="accent pulse">● {{ photos.size | default: 0 }} kare</span></div>
+		<h1>Kareler</h1>
+		<p>Gördüğüm, sevdiğim, hatırlamak istediğim anlar. Bir karenin üzerine gel; renk geri gelsin. Tıkla; hikayesi açılsın.</p>
+	</section>
+
+	{% if photos and photos.size > 0 %}
+	{% assign albums = photos | map: 'album' | compact | uniq %}
+	{% if albums.size > 1 %}
+	<div class="tools">
+		<div class="chips" role="group" aria-label="Albümler">
+			<button type="button" class="chip on" data-album="all" aria-pressed="true">Hepsi</button>
+			{% for a in albums %}<button type="button" class="chip" data-album="{{ a | slugify }}" aria-pressed="false">{{ a }}</button>{% endfor %}
+		</div>
+	</div>
+	{% endif %}
+
+	<section class="gallery" id="gallery" aria-label="Fotoğraflar">
+		{% for p in photos %}
+		{% assign no = forloop.index | prepend: '00' | slice: -3, 3 %}
+		<figure class="ph" tabindex="0" role="button" aria-label="{{ p.title | default: 'Fotoğraf' }} ({{ no }}), büyüt" style="animation-delay: {{ forloop.index0 | times: 0.12 }}s"
+			data-no="{{ no }}" data-full="{{ p.src | relative_url }}" data-title="{{ p.title | escape }}" data-place="{{ p.place | escape }}" data-date="{{ p.date | escape }}" data-coords="{{ p.coords | escape }}" data-note="{{ p.note | escape }}" data-post="{% if p.post %}{{ p.post | relative_url }}{% endif %}" data-albums="{{ p.album | slugify }}">
+			<img src="{{ p.src | relative_url }}" alt="{{ p.title | default: 'Fotoğraf' }}" loading="lazy" />
+			<div class="x" aria-hidden="true"></div>
+			<figcaption><span>Cap {{ no }}{% if p.place %} · {{ p.place }}{% endif %}</span><span>{{ p.date }}</span></figcaption>
+		</figure>
+		{% endfor %}
+	</section>
+
+	<div class="lightbox" id="lightbox" hidden>
+		<div class="lb-box" role="dialog" aria-modal="true" aria-label="Fotoğraf">
+			<div class="lb-img"><img id="lb-img" src="" alt="" /></div>
+			<div class="lb-info">
+				<p class="k" id="lb-no">Capture</p>
+				<h2 id="lb-title" style="font-family: var(--display); font-size: 26px; text-transform: uppercase; line-height: 1.1"></h2>
+				<dl>
+					<div><dt>Yer</dt><dd id="lb-place"></dd></div>
+					<div><dt>Tarih</dt><dd id="lb-date"></dd></div>
+					<div><dt>Koordinat</dt><dd id="lb-coords"></dd></div>
+				</dl>
+				<p id="lb-note"></p>
+				<a class="post" id="lb-post" href="#" hidden>İlgili günlük kaydı →</a>
+				<div class="lb-nav">
+					<button type="button" id="lb-prev" aria-label="Önceki fotoğraf">←</button>
+					<button type="button" id="lb-next" aria-label="Sonraki fotoğraf">→</button>
+					<button type="button" class="close" id="lb-close">Kapat</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	{% else %}
+	<p class="empty" style="margin-top: 40px">Kareler yolda</p>
+	{% endif %}
+</main>

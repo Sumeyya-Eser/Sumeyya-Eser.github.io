@@ -1,0 +1,36 @@
+title: Sümeyya Eser Arslan
+tagline: React Native & Mobile Developer
+description: Sümeyya Eser Arslan is a React Native and mobile developer with 5+ years of experience building iOS and Android apps, BLE/IoT integrations and end-to-end app releases.
+email: smeyyaeser@gmail.com
+url: https://sumeyya-eser.github.io
+baseurl: ""
+
+# Shown in the "Şu an" box on the journal page. Leave empty to hide it.
+now: ""
+
+markdown: kramdown
+permalink: /blog/:title/
+timezone: Europe/Istanbul
+
+plugins:
+  - jekyll-feed
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      nav: blog
+      lang: tr
+
+exclude:
+  - .vscode
+  - .DS_Store
+  - assets/sass
+  - README.md
+  - Gemfile
+  - Gemfile.lock

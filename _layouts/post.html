@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{% assign words = content | number_of_words %}
+{% assign mins = words | divided_by: 200 | at_least: 1 %}
+{% assign total = site.posts.size %}
+{% for p in site.posts %}{% if p.url == page.url %}{% assign n = total | minus: forloop.index0 %}{% endif %}{% endfor %}
+<main class="wrap">
+	<article class="article panel">
+		<div class="article-bar"><span>Entry {{ n | prepend: '00' | slice: -3, 3 }} · Okuma görünümü</span><span class="accent">Declassified</span></div>
+		{% if page.cover %}
+		<div class="cover">
+			<img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title }}" />
+			<div class="scan" aria-hidden="true"></div>
+		</div>
+		{% endif %}
+		<div class="article-in">
+			<p class="k">{% if page.tags.size > 0 %}{{ page.tags | join: ' · ' }} · {% endif %}{{ page.date | date: '%d.%m.%Y' }} · {{ mins }} dk okuma</p>
+			<h1>{{ page.title }}</h1>
+			<div class="prose">
+				{{ content }}
+			</div>
+			<nav class="pager" aria-label="Diğer kayıtlar">
+				{% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | truncate: 40 }}</a>{% else %}<a href="{{ '/blog/' | relative_url }}">← Tüm kayıtlar</a>{% endif %}
+				{% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title | truncate: 40 }} →</a>{% endif %}
+			</nav>
+		</div>
+	</article>
+</main>
